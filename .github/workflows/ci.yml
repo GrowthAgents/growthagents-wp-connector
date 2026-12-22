@@ -1,0 +1,25 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    name: PHP lint and version check
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # tags: the version check compares against v<version>
+      - name: PHP lint
+        run: |
+          php -l growthagents-connector.php
+          php -l uninstall.php
+      - name: One version, one build
+        run: bash scripts/check-version.sh

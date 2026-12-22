@@ -3,7 +3,7 @@
  * Plugin Name:       GrowthAgents Connector
  * Plugin URI:        https://growthagents.ai
  * Description:       Connects this WordPress site to GrowthAgents so it can publish through a dedicated, revocable connection instead of a shared application password.
- * Version:           0.1.3
+ * Version:           0.1.4
  * Requires at least: 5.6
  * Requires PHP:      7.4
  * Author:            GrowthAgents
@@ -20,7 +20,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Direct access is not allowed.
 }
 
-define( 'GROWTHAGENTS_CONNECTOR_VERSION', '0.1.3' );
+define( 'GROWTHAGENTS_CONNECTOR_VERSION', '0.1.4' );
 // Production by default. A site paired with a non-production GrowthAgents
 // environment (staging testing) overrides this in wp-config.php, above the
 // "That's all, stop editing!" line:
